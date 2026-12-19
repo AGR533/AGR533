@@ -50,10 +50,16 @@ Most of my work is in Python: cleaning real datasets, training and comparing ML 
 
 ## GitHub activity
 
- 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AGR533/AGR533/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AGR533/AGR533/output/github-snake.svg" />
+  <img alt="Agrima's contribution graph" src="https://raw.githubusercontent.com/AGR533/AGR533/output/github-snake.svg" />
+</picture>
 
 ## Let's connect
 
 💼 [LinkedIn: Agrima Sharma](https://www.linkedin.com/in/agrima-sharma-226aab3a2)
+
 📧 sharmaagrima112@gmail.com
+
 💻 The projects above are the best way to see how I work. Every claim here links to code you can check.
