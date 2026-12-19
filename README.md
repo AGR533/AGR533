@@ -1,4 +1,4 @@
- # Hi, I'm Agrima Sharma 👋
+  # Hi, I'm Agrima Sharma 👋
 
 **AI & Data Analysis student · Berlin, Germany · open to Werkstudent roles (up to 20 h/week)**
 
@@ -22,7 +22,7 @@ Most of my work is in Python: cleaning real datasets, training and comparing ML 
 | [AI Interview System](https://github.com/AGR533/AI-Interview-System) | Interview practice tool: paste in your resume and a job description, get questions tailored to your skills, ATS improvement tips and feedback on how ready you are. Includes a face-recognition component. I started it because I found interviews hard myself. | Python |
 | [Instagram Post Engagement](https://github.com/AGR533/ig-post-engagement-Classifications) | End-to-end project on my own Instagram account: pulled real post data through the Meta Graph API, engineered features and classified posts by engagement level. The dataset is small (70 real posts), so I'm honest in the notebook about what the results can and can't show. | Python, pandas, scikit-learn, Meta Graph API |
 | [UniTik: Securing a College Ticketing System](https://github.com/FOKanu/UniTik-College-Ticketing-Sytem) | Team project: a university support-ticketing platform with an AI chatbot. I was the Requirements Manager, then the Application Security Engineer in our OWASP project. I identified OWASP Top 10 risks in the app, recommended controls and hardened the backend Docker image and base image. | FastAPI, PostgreSQL/pgvector, Redis, React, Docker, OWASP |
-| AI Privacy Guard *(in progress)* | My startup idea: an AI tool that protects personal data when people use AI. I'm validating it with cybersecurity professionals and potential users, and building the first prototype. | Python, LLMs, privacy / security |
+| [AI Privacy Guard](https://github.com/AGR533/ai-privacy-guard) *(in progress)* | My startup project: an AI tool that protects personal data when people use AI. Structured as a Python package with apps, an evaluation suite, tests and GitHub Actions CI, alongside user research and interviews with cybersecurity professionals. | Python, LLMs, pytest, GitHub Actions |
 | [Telco Customer Churn](https://github.com/AGR533/-telco-customer-churn-analysis) | EDA and classification on the IBM Telco churn dataset: which customers leave and why, with a Random Forest model checked against a dummy baseline. | Python, pandas, scikit-learn, Jupyter |
 | [Customer Segmentation (K-Means)](https://github.com/AGR533/Customer_Personality_Analysis) | Clustering a marketing-campaign customer dataset with K-Means, with PCA plots, radar charts and cluster profiles (coursework). | Python, scikit-learn, Jupyter |
 | [Databases](https://github.com/AGR533/Databases) | SQL coursework, including a PostgreSQL database for a university feedback and management system. | PostgreSQL, SQL |
